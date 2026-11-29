@@ -54,6 +54,15 @@
                                 Hi, @Session["FullName"]
                             </span>
                         </li>
+                        string vaiTro = Session["Role"] as string;
+                        if (vaiTro == "Employee")
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" href="@Url.Content("~/Employee/Dashboard")">
+                                    TRANG NHÂN VIÊN
+                                </a>
+                            </li>
+                        }
                         <li class="nav-item">
                             <a class="nav-link" href="@Url.Action("Logout", "Account")">
                                 LOGOUT

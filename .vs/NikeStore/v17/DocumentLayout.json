@@ -1,281 +1,254 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\",
+  "WorkspaceRootPath": "D:\\kholuutrudetai\\LTWed\\NikeStore\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\customer\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\customer\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\customer\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\shared\\_customerlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\shared\\_customerlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\shared\\_customerlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\customer\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\shared\\_employeelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\shared\\_employeelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\content\\customer.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\content\\customer.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|d:\\laptrinhweb\\nikestore\\nikestore\\nikestore\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|d:\\laptrinhweb\\nikestore\\nikestore\\nikestore\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\customer\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\customer\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\customer\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\customer\\collections.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\collections.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\customer\\contact_about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\contact_about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\customer\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\customer\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\customer\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\customer\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\customer\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\customer\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\customer\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\customer\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\customer\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\customer\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\customer\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\customer\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\customer\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\customer\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|d:\\laptrinhweb\\nikestore\\nikestore\\nikestore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|d:\\laptrinhweb\\nikestore\\nikestore\\nikestore\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|d:\\laptrinhweb\\nikestore\\nikestore\\nikestore\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|d:\\laptrinhweb\\nikestore\\nikestore\\nikestore\\bin\\entityframework.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\bin\\entityframework.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|d:\\laptrinhweb\\nikestore\\nikestore\\nikestore\\bin\\entityframework.sqlserver.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\bin\\entityframework.sqlserver.dll||{177559E0-D141-11D0-92DF-00A0C9138C45}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\customer\\collectionproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\collectionproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\shared\\_managementlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\shared\\_managementlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\shared\\_managementlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\employee\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\employee\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\employee\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\content\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\content\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\content\\bootstrap.rtl.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\content\\bootstrap.rtl.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\employee\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\employee\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\employee\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\employee\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\employee\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\employee\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\employee\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\employee\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\employee\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\employee\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\admin\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\admin\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\admin\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\admin\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\admin\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\admin\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\controllers\\admin\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\couponcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\couponcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\productedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\productedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\couponedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\couponedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\useredit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\useredit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\usercreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\usercreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\categoryedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\categoryedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\categorycreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\categorycreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\inventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\inventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\coupons.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\coupons.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\productcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\productcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\employee\\customerdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\employee\\customerdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\employee\\customerdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\employee\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|d:\\kholuutrudetai\\ltwed\\nikestore\\nikestore\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\customer\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\customer\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\customer\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\customer\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\customer\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\customer\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\customer\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\customer\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\customer\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\customer\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\customer\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\customer\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\admin\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\admin\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\admin\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\admin\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\employee\\customers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\employee\\customers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\employee\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\employee\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\employee\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\customer\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\customer\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\leanh\\AppData\\Local\\Temp\\049df2e6-83f4-4c9f-950b-2e78e3fdc3e1_NikeStore_Employee.zip.3e1\\Controllers\\Employee\\OrderController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\customer\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\customer\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\customer\\collections.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\collections.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\employee\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\employee\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\employee\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\employee\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\employee\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\LapTrinhWeb\\NikeStore\\NikeStore\\nikestore\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\leanh\\AppData\\Local\\Temp\\26615c3a-7491-483c-9a91-5393dd402cbd_NikeStore_Employee.zip.cbd\\Controllers\\Employee\\OrderController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\leanh\\AppData\\Local\\Temp\\0b44f420-4bd6-4570-be43-6023425715a3_NikeStore_Employee.zip.5a3\\Controllers\\Employee\\DashboardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\leanh\\AppData\\Local\\Temp\\1aeb9671-71f2-4a72-8bf4-df6560d9bf30_NikeStore_Employee.zip.f30\\Controllers\\Employee\\CustomerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\leanh\\AppData\\Local\\Temp\\cd76f43c-e3bd-45d2-bc13-64453182a50b_NikeStore_Employee (1).zip.50b\\Controllers\\Employee\\OrderController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\leanh\\AppData\\Local\\Temp\\f6bfab68-8257-4e24-9ec1-705599763618_NikeStore_Employee (1).zip.618\\Controllers\\Employee\\DashboardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\leanh\\AppData\\Local\\Temp\\c8332e07-040a-4ac7-bcbb-9a930615067d_NikeStore_Employee (1).zip.67d\\Controllers\\Employee\\CustomerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\customer\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\customer\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\customer\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\admin\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\controllers\\admin\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\controllers\\admin\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\couponcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\couponcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\productedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\productedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\couponedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\couponedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\useredit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\useredit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\usercreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\usercreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\categoryedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\categoryedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\categorycreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\categorycreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\inventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\inventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\coupons.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\coupons.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\productcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\productcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|D:\\kholuutrudetai\\LTWed\\NikeStore\\nikestore\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{7CFA7797-F08C-4DB4-A50E-23D8B07E57FF}|NikeStore\\NikeStore.csproj|solutionrelative:nikestore\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
@@ -285,379 +258,81 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "DockedWidth": 264,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "role.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Models\\role.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Models\\role.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Models\\role.cs",
-              "RelativeToolTip": "NikeStore\\Models\\role.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAADwvx4AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Employee\\CustomerController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Employee\\CustomerController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Employee\\CustomerController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Employee\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-08T15:59:03.728Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "user.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Models\\user.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Models\\user.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Models\\user.cs",
-              "RelativeToolTip": "NikeStore\\Models\\user.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAowC8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-08T15:58:59.537Z",
+              "WhenOpened": "2026-11-03T17:10:24.695Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Register.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Register.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Register.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Register.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Customer\\Register.cshtml",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Employee\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Employee\\_ViewStart.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Employee\\_ViewStart.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Employee\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:31:14.213Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Customer\\AccountController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Customer\\AccountController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Customer\\AccountController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Customer\\AccountController.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAYwD0AAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:09:33.579Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Login.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Login.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Login.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Customer\\Login.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAABHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:31:04.305Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "_CustomerLayout.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Shared\\_CustomerLayout.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Shared\\_CustomerLayout.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Shared\\_CustomerLayout.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Shared\\_CustomerLayout.cshtml",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAuwEQAAABjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:23:33.705Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Site.css",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Content\\Site.css",
-              "RelativeDocumentMoniker": "NikeStore\\Content\\Site.css",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Content\\Site.css",
-              "RelativeToolTip": "NikeStore\\Content\\Site.css",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-03T16:54:42.46Z",
+              "WhenOpened": "2026-11-03T17:18:25.328Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Customer.css",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Content\\Customer.css",
-              "RelativeDocumentMoniker": "NikeStore\\Content\\Customer.css",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Content\\Customer.css",
-              "RelativeToolTip": "NikeStore\\Content\\Customer.css",
-              "ViewState": "AgIAAAsCAAAAAAAAAAAUwB4CAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-03T16:54:33.163Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Products.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Products.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Products.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Products.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Customer\\Products.cshtml",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAswDUAAACOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:29:50.341Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ProductDetails.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\ProductDetails.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\ProductDetails.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\ProductDetails.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Customer\\ProductDetails.cshtml",
-              "ViewState": "AgIAACgAAAAAAAAAAAAUwDEAAABKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:30:00.829Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Orders.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Orders.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Orders.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Orders.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Customer\\Orders.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:30:36.605Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Collections.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Collections.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Collections.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Collections.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Customer\\Collections.cshtml",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-08T12:54:44.47Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Contact_About.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Contact_About.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Contact_About.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Contact_About.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Customer\\Contact_About.cshtml",
-              "ViewState": "AgIAACcAAAAAAAAAAAAswDIAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-08T13:19:19.711Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
               "Title": "OrderController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Customer\\OrderController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Customer\\OrderController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Customer\\OrderController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Customer\\OrderController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Employee\\OrderController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Employee\\OrderController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Employee\\OrderController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Employee\\OrderController.cs",
+              "ViewState": "AgIAANkBAAAAAAAAAAAwwKwBAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:09:23.176Z",
+              "WhenOpened": "2026-11-03T17:10:09.154Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Checkout.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Checkout.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Checkout.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Checkout.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Customer\\Checkout.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAABHAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "_EmployeeLayout.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Shared\\_EmployeeLayout.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Shared\\_EmployeeLayout.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Shared\\_EmployeeLayout.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Shared\\_EmployeeLayout.cshtml",
+              "ViewState": "AgIAAIQDAAAAAAAAAAAAAKcDAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:30:22.196Z",
+              "WhenOpened": "2026-11-09T01:31:49.18Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "OrderDetails.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\OrderDetails.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\OrderDetails.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\OrderDetails.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Customer\\OrderDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "_CustomerLayout.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Shared\\_CustomerLayout.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Shared\\_CustomerLayout.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Shared\\_CustomerLayout.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Shared\\_CustomerLayout.cshtml",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAswDsAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:30:54.594Z",
+              "WhenOpened": "2026-11-09T08:40:46.737Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Customer\\HomeController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Customer\\HomeController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Customer\\HomeController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Customer\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:08:44.582Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "CheckoutController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Customer\\CheckoutController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Customer\\CheckoutController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Customer\\CheckoutController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Customer\\CheckoutController.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAmwDEAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:09:12.597Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Customer\\ProductController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Customer\\ProductController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Customer\\ProductController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Customer\\ProductController.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAAAYwFkAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:08:55.488Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "Home.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Home.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Home.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Home.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Customer\\Home.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:29:40.781Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Cart.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Cart.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Cart.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\Cart.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Customer\\Cart.cshtml",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAAC4AAADJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:30:12.102Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "CartController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Customer\\CartController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Customer\\CartController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Customer\\CartController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Customer\\CartController.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAQwC0AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:09:04.421Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "order.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Models\\order.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Models\\order.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Models\\order.cs",
-              "RelativeToolTip": "NikeStore\\Models\\order.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-08T15:21:08.721Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Model1.edmx [Diagram1]",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Models\\Model1.edmx",
-              "RelativeDocumentMoniker": "NikeStore\\Models\\Model1.edmx",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Models\\Model1.edmx [Diagram1]",
-              "RelativeToolTip": "NikeStore\\Models\\Model1.edmx [Diagram1]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
-              "WhenOpened": "2026-11-08T15:19:50.113Z",
-              "EditorCaption": " [Diagram1]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Web.config",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Web.config",
-              "RelativeDocumentMoniker": "NikeStore\\Web.config",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Web.config",
-              "RelativeToolTip": "NikeStore\\Web.config",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-11-08T15:18:03.463Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "EntityFramework.dll",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\bin\\EntityFramework.dll",
-              "RelativeDocumentMoniker": "NikeStore\\bin\\EntityFramework.dll",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\bin\\EntityFramework.dll",
-              "RelativeToolTip": "NikeStore\\bin\\EntityFramework.dll",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001697|",
-              "WhenOpened": "2026-11-08T15:17:44.474Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "EntityFramework.SqlServer.dll",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\bin\\EntityFramework.SqlServer.dll",
-              "RelativeDocumentMoniker": "NikeStore\\bin\\EntityFramework.SqlServer.dll",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\bin\\EntityFramework.SqlServer.dll",
-              "RelativeToolTip": "NikeStore\\bin\\EntityFramework.SqlServer.dll",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001697|",
-              "WhenOpened": "2026-11-08T15:17:45.692Z"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "CollectionProducts.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\CollectionProducts.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\CollectionProducts.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Customer\\CollectionProducts.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Customer\\CollectionProducts.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAACEAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-08T13:13:46.672Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 2,
               "Title": "_ManagementLayout.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Shared\\_ManagementLayout.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Shared\\_ManagementLayout.cshtml",
               "RelativeDocumentMoniker": "NikeStore\\Views\\Shared\\_ManagementLayout.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Shared\\_ManagementLayout.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Shared\\_ManagementLayout.cshtml",
               "RelativeToolTip": "NikeStore\\Views\\Shared\\_ManagementLayout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -666,523 +341,696 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Employee\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Employee\\_ViewStart.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Employee\\_ViewStart.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Employee\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T17:18:25.328Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\_ViewStart.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\_ViewStart.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:17:06.213Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "BundleConfig.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\App_Start\\BundleConfig.cs",
-              "RelativeDocumentMoniker": "NikeStore\\App_Start\\BundleConfig.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\App_Start\\BundleConfig.cs",
-              "RelativeToolTip": "NikeStore\\App_Start\\BundleConfig.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBYAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T16:55:58.774Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "bootstrap.min.css",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Content\\bootstrap.min.css",
-              "RelativeDocumentMoniker": "NikeStore\\Content\\bootstrap.min.css",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Content\\bootstrap.min.css",
-              "RelativeToolTip": "NikeStore\\Content\\bootstrap.min.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-03T16:56:30.103Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "RouteConfig.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\App_Start\\RouteConfig.cs",
-              "RelativeDocumentMoniker": "NikeStore\\App_Start\\RouteConfig.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\App_Start\\RouteConfig.cs",
-              "RelativeToolTip": "NikeStore\\App_Start\\RouteConfig.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:03:18.906Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "bootstrap.rtl.min.css",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Content\\bootstrap.rtl.min.css",
-              "RelativeDocumentMoniker": "NikeStore\\Content\\bootstrap.rtl.min.css",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Content\\bootstrap.rtl.min.css",
-              "RelativeToolTip": "NikeStore\\Content\\bootstrap.rtl.min.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-03T17:35:47.642Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\_ViewStart.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\_ViewStart.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T17:17:55.226Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "CustomerController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Employee\\CustomerController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Employee\\CustomerController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Employee\\CustomerController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Employee\\CustomerController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:10:24.695Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "OrderController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Employee\\OrderController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Employee\\OrderController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Employee\\OrderController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Employee\\OrderController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:10:09.154Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 6,
               "Title": "DashboardController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Employee\\DashboardController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Employee\\DashboardController.cs",
               "RelativeDocumentMoniker": "NikeStore\\Controllers\\Employee\\DashboardController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Employee\\DashboardController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Employee\\DashboardController.cs",
               "RelativeToolTip": "NikeStore\\Controllers\\Employee\\DashboardController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN8AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-03T17:09:57.55Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "InventoryController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\InventoryController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\InventoryController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\InventoryController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\InventoryController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:08:21.138Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "CouponController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\CouponController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\CouponController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\CouponController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\CouponController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:08:12.145Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "OrderController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\OrderController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\OrderController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\OrderController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\OrderController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:08:02.383Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "UserController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\UserController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\UserController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\UserController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\UserController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:07:52.888Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\CategoryController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\CategoryController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\CategoryController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\CategoryController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:07:39.73Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "DashboardController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\DashboardController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\DashboardController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\DashboardController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\DashboardController.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:07:15.981Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\ProductController.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\ProductController.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Controllers\\Admin\\ProductController.cs",
-              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\ProductController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:07:28.474Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "Global.asax.cs",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Global.asax.cs",
-              "RelativeDocumentMoniker": "NikeStore\\Global.asax.cs",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Global.asax.cs",
-              "RelativeToolTip": "NikeStore\\Global.asax.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T17:00:36.459Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "CouponCreate.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\CouponCreate.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\CouponCreate.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\CouponCreate.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\CouponCreate.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:37:37.991Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
-              "Title": "CouponEdit.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\CouponEdit.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\CouponEdit.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\CouponEdit.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\CouponEdit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:37:45.46Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 51,
-              "Title": "OrderDetails.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\OrderDetails.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\OrderDetails.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\OrderDetails.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\OrderDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:37:23.337Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 52,
-              "Title": "UserEdit.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\UserEdit.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\UserEdit.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\UserEdit.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\UserEdit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:37:02.212Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "ProductEdit.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\ProductEdit.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\ProductEdit.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\ProductEdit.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\ProductEdit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:34:07.485Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "Categories.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Categories.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Categories.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Categories.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\Categories.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:34:17.878Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 53,
-              "Title": "UserCreate.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\UserCreate.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\UserCreate.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\UserCreate.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\UserCreate.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:36:51.166Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 54,
-              "Title": "CategoryEdit.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\CategoryEdit.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\CategoryEdit.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\CategoryEdit.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\CategoryEdit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:36:38.489Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 55,
-              "Title": "CategoryCreate.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\CategoryCreate.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\CategoryCreate.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\CategoryCreate.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\CategoryCreate.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:36:29.618Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 56,
-              "Title": "ProductDetails.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\ProductDetails.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\ProductDetails.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\ProductDetails.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\ProductDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:36:13.419Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 57,
-              "Title": "Inventory.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Inventory.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Inventory.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Inventory.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\Inventory.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:34:59.456Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 58,
-              "Title": "Coupons.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Coupons.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Coupons.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Coupons.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\Coupons.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:34:41.956Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 59,
-              "Title": "Orders.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Orders.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Orders.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Orders.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\Orders.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:34:33.895Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 60,
-              "Title": "Users.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Users.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Users.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Users.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\Users.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:34:26.389Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 61,
-              "Title": "ProductCreate.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\ProductCreate.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\ProductCreate.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\ProductCreate.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\ProductCreate.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:33:59.277Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 62,
-              "Title": "Products.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Products.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Products.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Products.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\Products.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:33:50.025Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 63,
-              "Title": "Dashboard.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Dashboard.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Dashboard.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Admin\\Dashboard.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Admin\\Dashboard.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:33:32.124Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 7,
               "Title": "CustomerDetails.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Employee\\CustomerDetails.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Employee\\CustomerDetails.cshtml",
               "RelativeDocumentMoniker": "NikeStore\\Views\\Employee\\CustomerDetails.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Employee\\CustomerDetails.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Employee\\CustomerDetails.cshtml",
               "RelativeToolTip": "NikeStore\\Views\\Employee\\CustomerDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAQwFgAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-03T16:32:54.174Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 8,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T15:17:06.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Customer\\CartController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Customer\\CartController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Customer\\CartController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Customer\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T08:49:19.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Customer\\AccountController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Customer\\AccountController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Customer\\AccountController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Customer\\AccountController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T17:09:33.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Register.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Register.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Register.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Customer\\Register.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:31:14.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Web.config",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Web.config",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Web.config",
+              "RelativeToolTip": "NikeStore\\Views\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-11-27T23:53:32.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Login.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Login.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Login.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Customer\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:31:04.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "OrderDetails.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Employee\\OrderDetails.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\OrderDetails.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\OrderDetails.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\OrderDetails.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Customer\\OrderDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:30:54.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Cart.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Cart.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Cart.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Customer\\Cart.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC4AAADJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:30:12.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Customer\\OrderController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Customer\\OrderController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Customer\\OrderController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Customer\\OrderController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T09:12:42.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Customer\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Customer\\CheckoutController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Customer\\CheckoutController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Customer\\CheckoutController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T17:09:12.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Admin\\CategoryController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\CategoryController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Admin\\CategoryController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T17:07:39.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CouponController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Admin\\CouponController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\CouponController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Admin\\CouponController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\CouponController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T03:51:51.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Admin\\OrderController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\OrderController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Admin\\OrderController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T09:20:41.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Admin\\DashboardController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\DashboardController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Admin\\DashboardController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\DashboardController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T17:07:15.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Customers.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Employee\\Customers.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Employee\\Customers.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Employee\\Customers.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Employee\\Customers.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-09T01:30:16.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderDetails.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Employee\\OrderDetails.cshtml",
               "RelativeDocumentMoniker": "NikeStore\\Views\\Employee\\OrderDetails.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Employee\\OrderDetails.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Employee\\OrderDetails.cshtml",
               "RelativeToolTip": "NikeStore\\Views\\Employee\\OrderDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAQwOsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:32:14.659Z",
+              "WhenOpened": "2026-11-03T16:32:14.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Customer\\HomeController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Customer\\HomeController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Customer\\HomeController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Customer\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T17:08:44.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\leanh\\AppData\\Local\\Temp\\049df2e6-83f4-4c9f-950b-2e78e3fdc3e1_NikeStore_Employee.zip.3e1\\Controllers\\Employee\\OrderController.cs",
+              "ToolTip": "C:\\Users\\leanh\\AppData\\Local\\Temp\\049df2e6-83f4-4c9f-950b-2e78e3fdc3e1_NikeStore_Employee.zip.3e1\\Controllers\\Employee\\OrderController.cs [Read Only]",
+              "ViewState": "AgIAAAECAAAAAAAAAAAmwBwCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T08:39:02.156Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Checkout.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Checkout.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Customer\\Checkout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:30:22.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Collections.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Collections.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Collections.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Collections.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Customer\\Collections.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-08T12:54:44.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Home.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Home.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Home.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Customer\\Home.cshtml",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:29:40.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Web.config",
+              "RelativeDocumentMoniker": "NikeStore\\Web.config",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Web.config",
+              "RelativeToolTip": "NikeStore\\Web.config",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAD8AAADiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-11-09T01:47:59.71Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
-              "Title": "Orders.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Employee\\Orders.cshtml",
-              "RelativeDocumentMoniker": "NikeStore\\Views\\Employee\\Orders.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Employee\\Orders.cshtml",
-              "RelativeToolTip": "NikeStore\\Views\\Employee\\Orders.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:31:55.161Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 31,
               "Title": "Dashboard.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Employee\\Dashboard.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Employee\\Dashboard.cshtml",
               "RelativeDocumentMoniker": "NikeStore\\Views\\Employee\\Dashboard.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Employee\\Dashboard.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Employee\\Dashboard.cshtml",
               "RelativeToolTip": "NikeStore\\Views\\Employee\\Dashboard.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAQwJIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:31:46.025Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-03T16:31:46.025Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 32,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\leanh\\AppData\\Local\\Temp\\26615c3a-7491-483c-9a91-5393dd402cbd_NikeStore_Employee.zip.cbd\\Controllers\\Employee\\OrderController.cs",
+              "ToolTip": "C:\\Users\\leanh\\AppData\\Local\\Temp\\26615c3a-7491-483c-9a91-5393dd402cbd_NikeStore_Employee.zip.cbd\\Controllers\\Employee\\OrderController.cs [Read Only]",
+              "ViewState": "AgIAAPIBAAAAAAAAAAAmwA0CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T01:43:20.57Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Employee\\Orders.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Employee\\Orders.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Employee\\Orders.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Employee\\Orders.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAQwJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:31:55.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\leanh\\AppData\\Local\\Temp\\0b44f420-4bd6-4570-be43-6023425715a3_NikeStore_Employee.zip.5a3\\Controllers\\Employee\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\leanh\\AppData\\Local\\Temp\\0b44f420-4bd6-4570-be43-6023425715a3_NikeStore_Employee.zip.5a3\\Controllers\\Employee\\DashboardController.cs [Read Only]",
+              "ViewState": "AgIAAJUBAAAAAAAAAAAmwLABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T01:43:14.216Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\leanh\\AppData\\Local\\Temp\\1aeb9671-71f2-4a72-8bf4-df6560d9bf30_NikeStore_Employee.zip.f30\\Controllers\\Employee\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\leanh\\AppData\\Local\\Temp\\1aeb9671-71f2-4a72-8bf4-df6560d9bf30_NikeStore_Employee.zip.f30\\Controllers\\Employee\\CustomerController.cs [Read Only]",
+              "ViewState": "AgIAALkAAAAAAAAAAAAmwNQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T01:43:04.704Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\leanh\\AppData\\Local\\Temp\\cd76f43c-e3bd-45d2-bc13-64453182a50b_NikeStore_Employee (1).zip.50b\\Controllers\\Employee\\OrderController.cs",
+              "ToolTip": "C:\\Users\\leanh\\AppData\\Local\\Temp\\cd76f43c-e3bd-45d2-bc13-64453182a50b_NikeStore_Employee (1).zip.50b\\Controllers\\Employee\\OrderController.cs [Read Only]",
+              "ViewState": "AgIAALABAAAAAAAAAAAkwMgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T01:27:54.753Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\leanh\\AppData\\Local\\Temp\\f6bfab68-8257-4e24-9ec1-705599763618_NikeStore_Employee (1).zip.618\\Controllers\\Employee\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\leanh\\AppData\\Local\\Temp\\f6bfab68-8257-4e24-9ec1-705599763618_NikeStore_Employee (1).zip.618\\Controllers\\Employee\\DashboardController.cs [Read Only]",
+              "ViewState": "AgIAAJgBAAAAAAAAAAAkwLABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T01:27:45.655Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\leanh\\AppData\\Local\\Temp\\c8332e07-040a-4ac7-bcbb-9a930615067d_NikeStore_Employee (1).zip.67d\\Controllers\\Employee\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\leanh\\AppData\\Local\\Temp\\c8332e07-040a-4ac7-bcbb-9a930615067d_NikeStore_Employee (1).zip.67d\\Controllers\\Employee\\CustomerController.cs [Read Only]",
+              "ViewState": "AgIAALwAAAAAAAAAAAAkwNQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T01:27:37.675Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Site.css",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Content\\Site.css",
+              "RelativeDocumentMoniker": "NikeStore\\Content\\Site.css",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Content\\Site.css",
+              "RelativeToolTip": "NikeStore\\Content\\Site.css",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-03T16:54:42.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "user.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Models\\user.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Models\\user.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Models\\user.cs",
+              "RelativeToolTip": "NikeStore\\Models\\user.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAowC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-08T15:58:59.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "role.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Models\\role.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Models\\role.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Models\\role.cs",
+              "RelativeToolTip": "NikeStore\\Models\\role.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvx4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-08T15:59:03.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Products.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\Products.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\Products.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Customer\\Products.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswDUAAACOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:29:50.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProductDetails.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\ProductDetails.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Customer\\ProductDetails.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Customer\\ProductDetails.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Customer\\ProductDetails.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAUwDEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:30:00.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Admin\\UserController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\UserController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Admin\\UserController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T17:07:52.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Admin\\ProductController.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Controllers\\Admin\\ProductController.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Controllers\\Admin\\ProductController.cs",
+              "RelativeToolTip": "NikeStore\\Controllers\\Admin\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T17:07:28.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Global.asax.cs",
+              "RelativeDocumentMoniker": "NikeStore\\Global.asax.cs",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Global.asax.cs",
+              "RelativeToolTip": "NikeStore\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T17:00:36.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CouponCreate.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\CouponCreate.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\CouponCreate.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\CouponCreate.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\CouponCreate.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:37:37.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CouponEdit.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\CouponEdit.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\CouponEdit.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\CouponEdit.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\CouponEdit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:37:45.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "OrderDetails.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\OrderDetails.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\OrderDetails.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\OrderDetails.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\OrderDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:37:23.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "UserEdit.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\UserEdit.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\UserEdit.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\UserEdit.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\UserEdit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:37:02.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ProductEdit.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\ProductEdit.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\ProductEdit.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\ProductEdit.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\ProductEdit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:34:07.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Categories.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Categories.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Categories.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Categories.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\Categories.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:34:17.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UserCreate.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\UserCreate.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\UserCreate.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\UserCreate.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\UserCreate.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:36:51.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CategoryEdit.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\CategoryEdit.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\CategoryEdit.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\CategoryEdit.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\CategoryEdit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:36:38.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CategoryCreate.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\CategoryCreate.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\CategoryCreate.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\CategoryCreate.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\CategoryCreate.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:36:29.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ProductDetails.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\ProductDetails.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\ProductDetails.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\ProductDetails.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\ProductDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:36:13.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Inventory.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Inventory.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Inventory.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Inventory.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\Inventory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:34:59.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Coupons.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Coupons.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Coupons.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Coupons.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\Coupons.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:34:41.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Orders.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:34:33.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Users.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:34:26.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ProductCreate.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\ProductCreate.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\ProductCreate.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\ProductCreate.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\ProductCreate.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:33:59.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Products.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Products.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Products.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\Products.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:33:50.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "NikeStore\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "NikeStore\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T16:33:32.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
               "Title": "Error.cshtml",
-              "DocumentMoniker": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Shared\\Error.cshtml",
+              "DocumentMoniker": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Shared\\Error.cshtml",
               "RelativeDocumentMoniker": "NikeStore\\Views\\Shared\\Error.cshtml",
-              "ToolTip": "D:\\LapTrinhWeb\\NikeStore\\NikeStore\\NikeStore\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\kholuutrudetai\\LTWed\\NikeStore\\NikeStore\\Views\\Shared\\Error.cshtml",
               "RelativeToolTip": "NikeStore\\Views\\Shared\\Error.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T16:24:40.404Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-03T16:24:40.404Z"
             }
           ]
         }

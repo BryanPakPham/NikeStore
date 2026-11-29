@@ -24,8 +24,11 @@ namespace NikeStore.Controllers.Employee
         //   Session["FullName"] (string) - họ tên hiển thị
         //   Session["Role"]     (string) - "Customer" / "Employee" / "Admin"
         // Người chưa đăng nhập hoặc không phải Employee/Admin sẽ bị chuyển về trang Login.
+
+        // kiem tra dang nhap cua nhan vien 
         protected static readonly bool RequireLogin = true;
 
+        // Lấy user_id của nhân viên đang đăng nhập (hoặc null nếu chưa đăng nhập)
         protected int? CurrentUserId
         {
             get
@@ -38,6 +41,7 @@ namespace NikeStore.Controllers.Employee
             }
         }
 
+        // kiem tr nguoi dang nhap co phai la nhan vien hay khong
         private bool IsStaff()
         {
             string role = Convert.ToString(Session["Role"] ?? Session["RoleName"]);
@@ -45,7 +49,7 @@ namespace NikeStore.Controllers.Employee
                 && (string.Equals(role, "Employee", StringComparison.OrdinalIgnoreCase)
                     || string.Equals(role, "Admin", StringComparison.OrdinalIgnoreCase));
         }
-
+        // kiem tra nguoi dang nhap co phai la admin hay khong
         protected override void OnActionExecuting(ActionExecutingContext filterContext)
         {
             if (RequireLogin && !IsStaff())
