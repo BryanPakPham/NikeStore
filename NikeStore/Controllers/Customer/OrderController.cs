@@ -92,5 +92,99 @@ namespace NikeStore.Controllers.Customer
 
             return Redirect("~/Customer/Home/Index");
         }
+
+
+        // Danh sách đơn hàng của khách hàng
+        public ActionResult Index()
+        {
+            // Kiểm tra đăng nhập
+            if (Session["UserID"] == null ||
+                Session["Role"] == null ||
+                Session["Role"].ToString() != "Customer")
+            {
+                TempData["ThongBao"] = "Please login to view your orders!";
+                return RedirectToAction("Login", "Account");
+            }
+
+            int customerId = Convert.ToInt32(Session["UserID"]);
+
+            // Chỉ lấy đơn hàng của khách hàng đang đăng nhập
+            var danhSachDonHang = data.orders
+                .Where(o => o.customer_id == customerId)
+                .OrderByDescending(o => o.order_date)
+                .ToList();
+
+            return View("~/Views/Customer/Orders.cshtml", danhSachDonHang);
+        }
+
+        // Xem chi tiết đơn hàng
+        public ActionResult Details(int id)
+        {
+            if (Session["UserID"] == null ||
+                Session["Role"] == null ||
+                Session["Role"].ToString() != "Customer")
+            {
+                TempData["ThongBao"] = "Please login to view your orders!";
+                return RedirectToAction("Login", "Account");
+            }
+
+            int customerId = Convert.ToInt32(Session["UserID"]);
+
+            // Kiểm tra đơn hàng thuộc về khách hàng đang đăng nhập
+            var donHang = data.orders.FirstOrDefault(o =>
+                o.order_id == id &&
+                o.customer_id == customerId);
+
+            if (donHang == null)
+            {
+                return HttpNotFound();
+            }
+
+            return View("~/Views/Customer/Details.cshtml", donHang);
+        }
+
+        // Khách hàng hủy đơn hàng
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public ActionResult Cancel(int id)
+        {
+            // Kiểm tra đăng nhập và vai trò
+            if (Session["UserID"] == null ||
+                Session["Role"] == null ||
+                Session["Role"].ToString() != "Customer")
+            {
+                TempData["ThongBao"] = "Please login to cancel your order!";
+                return RedirectToAction("Login", "Account");
+            }
+
+            int customerId = Convert.ToInt32(Session["UserID"]);
+
+            // Chỉ tìm đơn hàng thuộc về khách hàng đang đăng nhập
+            var donHang = data.orders.FirstOrDefault(o =>
+                o.order_id == id &&
+                o.customer_id == customerId);
+
+            if (donHang == null)
+            {
+                return HttpNotFound();
+            }
+
+            // Chỉ được hủy khi đơn hàng chưa được xác nhận
+            if (donHang.order_status != "Pending")
+            {
+                TempData["ThongBao"] = "This order can no longer be cancelled!";
+                return RedirectToAction("Index");
+            }
+
+            donHang.order_status = "Cancelled";
+            donHang.updated_at = DateTime.Now;
+
+            data.SaveChanges();
+
+            TempData["ThongBao"] = "Your order has been cancelled successfully!";
+
+            return RedirectToAction("Index");
+        }
+
     }
 }

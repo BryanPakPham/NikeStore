@@ -1,0 +1,43 @@
+﻿
+@model NikeStore.Models.order
+
+@{
+    ViewBag.Title = "Order Details";
+    Layout = "~/Views/Shared/_CustomerLayout.cshtml";
+}
+
+<div class="container py-5">
+    <h2 class="fw-bold mb-4">ORDER DETAILS</h2>
+
+    <div class="card shadow-sm border-0 p-4">
+        <h5 class="fw-bold mb-3">Order: @Model.order_code</h5>
+
+        <p>
+            <strong>Order Date:</strong>
+            @(Model.order_date.HasValue ? Model.order_date.Value.ToString("dd/MM/yyyy HH:mm"): "")
+        </p>
+
+        <p><strong>Recipient:</strong> @Model.recipient_name</p>
+        <p><strong>Phone:</strong> @Model.recipient_phone</p>
+        <p><strong>Shipping Address:</strong> @Model.shipping_address</p>
+
+        <hr />
+
+        <p>
+            <strong>Order Status:</strong>
+            <span class="badge bg-primary">@Model.order_status</span>
+        </p>
+
+        <p><strong>Payment Status:</strong> @Model.payment_status</p>
+        <p><strong>Payment Method:</strong> @Model.payment_method</p>
+
+        <h5 class="fw-bold mt-3">
+            Total: @String.Format("{0:N0} đ", Model.total_amount)
+        </h5>
+
+        <a href="@Url.Action("Index", "Order")"
+           class="btn btn-outline-dark mt-3">
+            Back to My Orders
+        </a>
+    </div>
+</div>

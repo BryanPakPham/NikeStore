@@ -47,15 +47,28 @@
                     </li>
                 </ul>
                 <!-- RIGHT MENU -->
+
                 <ul class="navbar-nav customer-account-links align-items-center">
                     @if (Session["UserID"] != null)
                     {
-                        <li class="nav-item">
-                            <span class="nav-link fw-bold">
-                                Hi, @Session["FullName"]
-                            </span>
-                        </li>
                         string vaiTro = Session["Role"] as string;
+
+                        <li class="nav-item">
+                            @if (vaiTro == "Customer")
+                            {
+                                <a class="nav-link fw-bold"
+                                   href="@Url.Action("Index", "Order")">
+                                    Hi, @Session["FullName"]
+                                </a>
+                            }
+                            else
+                            {
+                                <span class="nav-link fw-bold">
+                                    Hi, @Session["FullName"]
+                                </span>
+                            }
+                        </li>
+
                         if (vaiTro == "Employee")
                         {
                             <li class="nav-item">
@@ -64,6 +77,7 @@
                                 </a>
                             </li>
                         }
+
                         <li class="nav-item">
                             <a class="nav-link" href="@Url.Action("Logout", "Account")">
                                 LOGOUT
@@ -79,12 +93,14 @@
                             <a class="nav-link" href="@Url.Action("Register", "Account")">REGISTER</a>
                         </li>
                     }
+
                     <li class="nav-item">
                         <a class="nav-link cart-link" href="@Url.Content("~/Customer/Cart/Index")">
                             CART <span class="cart-count">@(Session["CartCount"] ?? 0)</span>
                         </a>
                     </li>
                 </ul>
+
             </div>
         </div>
     </nav>

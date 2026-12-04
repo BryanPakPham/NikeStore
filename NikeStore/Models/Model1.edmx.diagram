@@ -4,15 +4,15 @@
   <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
-      <Diagram DiagramId="5de519faf9634e59af12c3fa39859b80" Name="Diagram1">
+      <Diagram DiagramId="5de519faf9634e59af12c3fa39859b80" Name="Diagram1" ZoomLevel="64">
         <EntityTypeShape EntityType="NikeStoreDBModel.cart_details" Width="1.5" PointX="7.5" PointY="6.5" IsExpanded="true" />
         <EntityTypeShape EntityType="NikeStoreDBModel.cart" Width="1.5" PointX="5.25" PointY="6.625" IsExpanded="true" />
         <EntityTypeShape EntityType="NikeStoreDBModel.category" Width="1.5" PointX="1.5" PointY="22.25" IsExpanded="true" />
         <EntityTypeShape EntityType="NikeStoreDBModel.color" Width="1.5" PointX="3.75" PointY="21.625" IsExpanded="true" />
-        <EntityTypeShape EntityType="NikeStoreDBModel.coupon" Width="1.5" PointX="3" PointY="10.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="NikeStoreDBModel.coupon" Width="1.5" PointX="10.25" PointY="6.5" IsExpanded="true" />
         <EntityTypeShape EntityType="NikeStoreDBModel.inventory_transactions" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
-        <EntityTypeShape EntityType="NikeStoreDBModel.order_details" Width="1.5" PointX="7.5" PointY="11.25" IsExpanded="true" />
-        <EntityTypeShape EntityType="NikeStoreDBModel.order" Width="1.5" PointX="5.25" PointY="10" IsExpanded="true" />
+        <EntityTypeShape EntityType="NikeStoreDBModel.order_details" Width="1.5" PointX="15.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="NikeStoreDBModel.order" Width="1.5" PointX="12.5" PointY="7.125" IsExpanded="true" />
         <EntityTypeShape EntityType="NikeStoreDBModel.product_colors" Width="1.5" PointX="6" PointY="16.5" IsExpanded="true" />
         <EntityTypeShape EntityType="NikeStoreDBModel.product_images" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
         <EntityTypeShape EntityType="NikeStoreDBModel.product_variants" Width="1.5" PointX="3" PointY="17.375" IsExpanded="true" />

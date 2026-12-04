@@ -1,8 +1,76 @@
 ﻿
+@model IEnumerable<NikeStore.Models.order>
+
 @{
-    ViewBag.Title = "Orders";
+    ViewBag.Title = "My Orders";
     Layout = "~/Views/Shared/_CustomerLayout.cshtml";
 }
 
-<h2>Orders</h2>
+<div class="container py-5">
+    <h2 class="fw-bold mb-4">MY ORDERS</h2>
 
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            You haven't placed any orders yet.
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="table table-bordered align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Order Code</th>
+                        <th>Order Date</th>
+                        <th>Total Amount</th>
+                        <th>Order Status</th>
+                        <th>Payment Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.order_code</td>
+                            <td>
+                                @(item.order_date.HasValue ? item.order_date.Value.ToString("dd/MM/yyyy HH:mm"): "")
+                            </td>
+                            <td>@String.Format("{0:N0} đ", item.total_amount)</td>
+                            <td>
+                                <span class="badge bg-primary">
+                                    @item.order_status
+                                </span>
+                            </td>
+                            <td>@item.payment_status</td>
+                            <
+                            <td>
+                                <a href="@Url.Action("Details", "Order", new { id = item.order_id })"
+                                   class="btn btn-dark btn-sm">
+                                    Details
+                                </a>
+
+                                @if (item.order_status == "Pending")
+                                {
+                                    using (Html.BeginForm("Cancel", "Order",
+                                        new { id = item.order_id }, FormMethod.Post))
+                                    {
+                                        @Html.AntiForgeryToken()
+
+                                        <button type="submit"
+                                                class="btn btn-outline-danger btn-sm mt-1"
+                                                onclick="return confirm('Are you sure you want to cancel this order?');">
+                                            Cancel
+                                        </button>
+                                    }
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

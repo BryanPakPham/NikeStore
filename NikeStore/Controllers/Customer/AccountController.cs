@@ -17,10 +17,11 @@ namespace NikeStore.Controllers.Customer
             return View("~/Views/Customer/Register.cshtml");
         }
 
+
         // Xử lý đăng ký
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public ActionResult Register(string full_name, string email, string password, string phone, string address)
+        public ActionResult Register(string full_name, string email, string password, string phone)
         {
             email = (email ?? "").Trim();
 
@@ -55,7 +56,8 @@ namespace NikeStore.Controllers.Customer
             taiKhoan.email = email;
             taiKhoan.password_hash = AccountPassword.Hash(password);
             taiKhoan.phone = phone;
-            taiKhoan.address = address;
+            taiKhoan.address = null;
+
             taiKhoan.role_id = roleCustomer.role_id;
             taiKhoan.is_active = true;
             taiKhoan.created_at = DateTime.Now;
@@ -67,6 +69,7 @@ namespace NikeStore.Controllers.Customer
 
             return Redirect("~/Customer/Home/Index");
         }
+
 
         // Hiển thị trang đăng nhập
         public ActionResult Login()
