@@ -9,25 +9,70 @@
         <p class="products-breadcrumb">NIKE / PRODUCTS</p>
         <h1>ALL SHOES</h1>
         <p>Discover your style. Find the perfect pair for every step.</p>
-        <!-- FILTER BY PRICE -->
-        <form method="get" action="@Url.Content("~/Customer/Product/Index")" class="row g-2 mb-4 justify-content-end">
-            <div class="col-auto">
-                <label class="form-label">Minimum Price</label>
-                <input type="number" name="minPrice" class="form-control" placeholder="From" min="0" value="@Request.QueryString["minPrice"]" />
+
+        <!-- PRODUCT FILTER -->
+        <div class="product-filter-panel">
+            <div class="product-filter-header">
+                <div class="product-filter-title">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M4 7h16M4 17h16" />
+                        <circle cx="9" cy="7" r="3" fill="#f7f7f7" />
+                        <circle cx="15" cy="17" r="3" fill="#f7f7f7" />
+                    </svg>
+                    <span>Filter products</span>
+                </div>
+
+                <a href="@Url.Content("~/Customer/Product/Index")" class="product-filter-clear">Clear all</a>
             </div>
-            <div class="col-auto">
-                <label class="form-label">Maximum Price</label>
-                <input type="number" name="maxPrice" class="form-control" placeholder="To" min="0" value="@Request.QueryString["maxPrice"]" />
-            </div>
-            <div class="col-auto d-flex align-items-end gap-2">
-                <button type="submit" class="btn btn-dark">FILTER</button>
-                <a href="@Url.Content("~/Customer/Product/Index")" class="btn btn-outline-dark">CLEAR</a>
-            </div>
-        </form>
+
+            <form method="get" action="@Url.Content("~/Customer/Product/Index")" class="product-filter-form">
+                <!-- Giữ danh mục đang chọn -->
+                <input type="hidden" name="categoryName" value="@Request.QueryString["categoryName"]" />
+
+                <!-- Tìm kiếm theo tên -->
+                <div class="product-filter-field">
+                    <label for="filterKeyword">Product name</label>
+                    <div class="product-search-input">
+                        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <circle cx="11" cy="11" r="7" />
+                            <path d="m16 16 5 5" />
+                        </svg>
+                        <input type="search" id="filterKeyword" name="keyword" placeholder="Search by product name..." value="@Request.QueryString["keyword"]" />
+                    </div>
+                </div>
+
+                <!-- Giá tối thiểu -->
+                <div class="product-filter-field">
+                    <label for="filterMinPrice">Min price (₫)</label>
+                    <input type="number" id="filterMinPrice" name="minPrice" placeholder="0" min="0" step="any" value="@Request.QueryString["minPrice"]" />
+                </div>
+
+                <!-- Giá tối đa -->
+                <div class="product-filter-field">
+                    <label for="filterMaxPrice">Max price (₫)</label>
+                    <input type="number" id="filterMaxPrice" name="maxPrice" placeholder="Any price" min="0" step="any" value="@Request.QueryString["maxPrice"]" />
+                </div>
+
+                <!-- Các nút thao tác -->
+                <div class="product-filter-actions">
+                    <button type="submit" class="product-filter-submit">Apply filters</button>
+                    <a href="@Url.Content("~/Customer/Product/Index")" class="product-filter-reset">Reset</a>
+                </div>
+            </form>
+        </div>
     </div>
+
     <div class="products-toolbar">
-        <span>@(Model == null ? 0 : Model.Count()) Products</span>
+        @if (!string.IsNullOrWhiteSpace(ViewBag.Keyword as string))
+        {
+            <span>Search results for "<strong>@ViewBag.Keyword</strong>": @Model.Count() product(s)</span>
+        }
+        else
+        {
+            <span>@Model.Count() Products</span>
+        }
     </div>
+
     <div class="row g-4">
         @if (Model != null && Model.Any())
         {
@@ -62,7 +107,8 @@
         {
             <div class="col-12 text-center py-5">
                 <h4>No products found</h4>
-                <p class="text-muted">There are currently no available products.</p>
+                <p class="text-muted">Try another product name or change your filters.</p>
+                <a href="@Url.Content("~/Customer/Product/Index")" class="btn btn-outline-dark mt-2">VIEW ALL PRODUCTS</a>
             </div>
         }
     </div>

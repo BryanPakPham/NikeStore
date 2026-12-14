@@ -7,7 +7,7 @@
     <title>@ViewBag.Title - Nike Store</title>
     @Styles.Render("~/Content/css")
     @Scripts.Render("~/bundles/modernizr")
-    <link rel="stylesheet" href="@Url.Content("~/Content/Customer.css")" />
+    <link rel="stylesheet" href="@Url.Content("~/Content/Customer.css")?v=2" />
 
     <link rel="stylesheet" href="@Url.Content("~/Content/Typography.css?v=20261117")" />
 </head>
@@ -47,7 +47,24 @@
                     </li>
                 </ul>
                 <!-- RIGHT MENU -->
+                <form method="get"
+                      action="@Url.Content("~/Customer/Product/Index")"
+                      class="d-flex gap-2 me-lg-3 my-2 my-lg-0"
+                      role="search">
 
+                    <input type="search"
+                           name="keyword"
+                           class="form-control"
+                           placeholder="Search shoes..."
+                           aria-label="Search products"
+                           value="@Request.QueryString["keyword"]"
+                           style="max-width: 200px;" />
+
+                    <button type="submit"
+                            class="btn btn-outline-dark">
+                        Search
+                    </button>
+                </form>
                 <ul class="navbar-nav customer-account-links align-items-center">
                     @if (Session["UserID"] != null)
                     {

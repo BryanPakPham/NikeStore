@@ -9,29 +9,47 @@ namespace NikeStore.Controllers.Customer
     public class ProductController : Controller
     {
         public NikeStoreDBEntities data = new NikeStoreDBEntities();
-        public ActionResult Index(decimal? minPrice, decimal? maxPrice, string categoryName)
+        public ActionResult Index(decimal? minPrice, decimal? maxPrice, string categoryName, string keyword)
         {
             var sanPham = data.products.Where(p => p.is_active == true);
+
+            // Tìm kiếm theo tên sản phẩm
+            keyword = (keyword ?? "").Trim();
+            if (!string.IsNullOrWhiteSpace(keyword))
+            {
+                string tuKhoa = keyword.ToLower();
+                sanPham = sanPham.Where(p => p.product_name.ToLower().Contains(tuKhoa));
+            }
+
             // Lọc theo danh mục
             if (!string.IsNullOrEmpty(categoryName))
             {
                 sanPham = sanPham.Where(p => p.categories.Any(c => c.category_name == categoryName));
             }
-            // Lọc theo giá
+
+            // Lọc theo giá tối thiểu
             if (minPrice.HasValue)
             {
                 sanPham = sanPham.Where(p => p.price >= minPrice.Value);
             }
+
+            // Lọc theo giá tối đa
             if (maxPrice.HasValue)
             {
                 sanPham = sanPham.Where(p => p.price <= maxPrice.Value);
             }
+
             var danhSachSanPham = sanPham.ToList();
+
             // Lấy ảnh Side của sản phẩm
             var danhSachId = danhSachSanPham.Select(p => p.product_id).ToList();
             ViewBag.DanhSachAnh = data.product_images
                 .Where(i => danhSachId.Contains(i.product_id) && i.image_angle == "Side")
                 .ToList();
+
+            ViewBag.Keyword = keyword;
+            ViewBag.CategoryName = categoryName;
+
             return View("~/Views/Customer/Products.cshtml", danhSachSanPham);
         }
 

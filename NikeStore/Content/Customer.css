@@ -542,3 +542,231 @@
 	background-image: url('images/bg-img.jpg');
 	width:100%;
 }
+/* =========================================
+   PRODUCT SEARCH & FILTER
+   ========================================= */
+
+.product-filter-panel {
+	background: #f7f7f7;
+	border: 1px solid #e8e8e8;
+	border-radius: 14px;
+	padding: 24px;
+	margin-top: 28px;
+	margin-bottom: 24px;
+}
+
+/* Tiêu đề bộ lọc */
+.product-filter-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 20px;
+}
+
+.product-filter-title {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	color: #111111;
+	font-size: 17px;
+	font-weight: 700;
+}
+
+.product-filter-clear {
+	color: #777777;
+	font-size: 13px;
+	text-decoration: underline;
+	text-underline-offset: 4px;
+	transition: color 0.2s ease;
+}
+
+	.product-filter-clear:hover {
+		color: #111111;
+	}
+
+/* Bố cục bộ lọc */
+.product-filter-form {
+	display: grid;
+	grid-template-columns: minmax(240px, 2fr) minmax(130px, 1fr) minmax(130px, 1fr) auto;
+	align-items: end;
+	gap: 16px;
+	margin: 0;
+}
+
+/* Các trường nhập liệu */
+.product-filter-field {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	min-width: 0;
+}
+
+	.product-filter-field label {
+		font-size: 13px;
+		font-weight: 600;
+		color: #333333;
+		margin: 0;
+	}
+
+	.product-filter-field input {
+		box-sizing: border-box;
+		width: 100%;
+		min-width: 0;
+		height: 46px;
+		padding: 0 14px;
+		background: #ffffff;
+		border: 1px solid #d9d9d9;
+		border-radius: 8px;
+		color: #111111;
+		font-size: 14px;
+		outline: none;
+		transition: border-color 0.2s ease, box-shadow 0.2s ease;
+	}
+
+		.product-filter-field input::placeholder {
+			color: #999999;
+		}
+
+		.product-filter-field input:focus {
+			border-color: #111111;
+			box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.06);
+		}
+
+/* Icon trong ô tìm kiếm */
+.product-search-input {
+	position: relative;
+	width: 100%;
+}
+
+	.product-search-input svg {
+		position: absolute;
+		top: 50%;
+		left: 14px;
+		transform: translateY(-50%);
+		color: #777777;
+		pointer-events: none;
+	}
+
+	.product-search-input input {
+		padding-left: 43px;
+	}
+
+/* Các nút thao tác */
+.product-filter-actions {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.product-filter-submit,
+.product-filter-reset {
+	box-sizing: border-box;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	height: 46px;
+	padding: 0 22px;
+	border-radius: 8px;
+	font-size: 13px;
+	font-weight: 600;
+	white-space: nowrap;
+	text-decoration: none;
+	cursor: pointer;
+	transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Nút Apply filters */
+.product-filter-submit {
+	background: #111111;
+	color: #ffffff;
+	border: 1px solid #111111;
+}
+
+	.product-filter-submit:hover {
+		background: #383838;
+		border-color: #383838;
+	}
+
+/* Nút Reset */
+.product-filter-reset {
+	background: #ffffff;
+	color: #111111;
+	border: 1px solid #d9d9d9;
+}
+
+	.product-filter-reset:hover {
+		background: #e9e9e9;
+		color: #111111;
+		border-color: #111111;
+	}
+
+/* Giữ khoảng cách với danh sách sản phẩm */
+.customer-products-heading {
+	margin-bottom: 20px;
+}
+
+.products-toolbar {
+	padding: 4px 0 16px;
+	border-bottom: 1px solid #e8e8e8;
+	margin-bottom: 24px;
+	color: #555555;
+	font-weight: 500;
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+   ========================================= */
+
+@media (max-width: 1199.98px) {
+	.product-filter-form {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.product-filter-actions {
+		width: 100%;
+	}
+
+	.product-filter-submit,
+	.product-filter-reset {
+		flex: 1;
+	}
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+   ========================================= */
+
+@media (max-width: 575.98px) {
+	.product-filter-panel {
+		padding: 16px;
+		border-radius: 12px;
+		margin-top: 20px;
+	}
+
+	.product-filter-form {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 12px;
+	}
+
+	.product-filter-field:first-of-type {
+		grid-column: 1 / -1;
+	}
+
+	.product-filter-actions {
+		grid-column: 1 / -1;
+	}
+
+	.product-filter-submit,
+	.product-filter-reset {
+		flex: 1;
+		padding: 0 12px;
+	}
+
+	.product-filter-title {
+		font-size: 15px;
+	}
+
+	.customer-products-heading h1 {
+		font-size: 32px;
+	}
+}
